@@ -24,6 +24,14 @@ control, physical AI, machine vision, state estimation, and scientific software.
 | **[Inspect Robots Analysis](https://github.com/Vedangalle/inspect-robots-analysis)** · **[Verifier](https://github.com/Vedangalle/inspect-robots-verifier)** | Auditable physical-AI evaluation through comparability-gated statistics, hierarchical uncertainty, temporal multi-camera evidence, conservative abstention, and replayable provenance. |
 | **ComFree-MPC · IRIS Lab** | Low-level MuJoCo execution, control allocation, actuator dynamics, and validation infrastructure for a three-drone contact-manipulation stack, integrated beneath team-owned CasADi/IPOPT MPC. |
 
+## Upstream
+
+**[MuJoCo · Google DeepMind](https://github.com/google-deepmind/mujoco/pull/3522)**
+
+Contributed a scale-relative discriminant tolerance to `mju_springDamper`, restoring
+time-unit-invariant regime selection across overdamped, critical, and underdamped
+dynamics with upstream regression coverage.
+
 ## Working notes
 
 My broader research question is simple:
